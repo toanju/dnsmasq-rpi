@@ -1,8 +1,8 @@
 FROM docker.io/alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
-# renovate: datasource=repology depName=alpine_3_24/curl versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/curl versioning=loose
 ARG CURL_VERSION="8.23.0-r0"
-# renovate: datasource=repology depName=alpine_3_24/dnsmasq versioning=loose
+# renovate: datasource=repology depName=alpine_3_25/dnsmasq versioning=loose
 ARG DNSMASQ_VERSION="2.93-r0"
 
 RUN apk -U add --no-cache \
