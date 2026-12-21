@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.1](https://github.com/toanju/dnsmasq-rpi/compare/0.3.0...0.3.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update docker.io/alpine docker tag to v3.25.1 ([#186](https://github.com/toanju/dnsmasq-rpi/issues/186)) ([d026430](https://github.com/toanju/dnsmasq-rpi/commit/d026430b3af2b97ee77bb0e861a8e12df7344001))
+* **deps:** update docker.io/alpine:3.25.1 docker digest to deacde4 ([#188](https://github.com/toanju/dnsmasq-rpi/issues/188)) ([5b1e8f2](https://github.com/toanju/dnsmasq-rpi/commit/5b1e8f2b4bc2338549ec04f35c33ecb33cbe8911))
+
 ## [0.3.0](https://github.com/toanju/dnsmasq-rpi/compare/0.2.6...0.3.0) (2026-12-06)
 
 
